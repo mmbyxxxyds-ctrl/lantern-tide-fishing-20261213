@@ -1,5 +1,11 @@
 # Lantern Tide — One Cast at Dusk
 
+[![make.fun · best-fishing-game-20261213-1200](https://make.fun/badge/best-fishing-game-20261213-1200.svg)](https://make.fun/bounty/best-fishing-game-20261213-1200?utm_source=github&utm_medium=readme&utm_campaign=best-fishing-game-20261213-1200)
+[![rank](https://make.fun/badge/best-fishing-game-20261213-1200/mmbyxxxyds-ctrl/lantern-tide-fishing-20261213/rank.svg)](https://make.fun/bounty/best-fishing-game-20261213-1200/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-fishing-game-20261213-1200)
+[![reward](https://make.fun/badge/best-fishing-game-20261213-1200/mmbyxxxyds-ctrl/lantern-tide-fishing-20261213/reward.svg)](https://make.fun/bounty/best-fishing-game-20261213-1200?utm_source=github&utm_medium=readme&utm_campaign=best-fishing-game-20261213-1200)
+
+Built for make.fun's [“Make the best fishing game” bounty](https://make.fun/bounty/best-fishing-game-20261213-1200).
+
 A tiny original fishing game about a lantern-keeper, a wooden dock, and the
 hour when the water turns gold and then indigo. Floating lanterns draw fish
 up from three depths; the later (and darker) it gets, the stranger the fish.
